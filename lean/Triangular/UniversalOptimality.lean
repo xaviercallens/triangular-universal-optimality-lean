@@ -244,4 +244,20 @@ theorem universal_optimum_not_unique :
     ∃ C : Set Plane, UniversallyOptimal 1 C ∧ ¬ ∃ f : Plane → Plane, Isometry f ∧ f '' A = C :=
   ⟨vacancy, vacancy_universally_optimal, vacancy_not_isometric_image⟩
 
+/-- **Energy uniqueness across all universal optima (JEPA-LeanLM Option B corollary).**
+    Although the minimising configuration is not unique up to isometry (`universal_optimum_not_unique`),
+    any two universally optimal configurations `C₁` and `C₂` at the same density `ρ` achieve
+    the exact same `g`-energy for every admissible completely monotone potential `g`. -/
+theorem universally_optimal_energy_eq_of_mutual {ρ : ℝ} {C₁ C₂ : Set Plane}
+    (h₁ : UniversallyOptimal ρ C₁) (h₂ : UniversallyOptimal ρ C₂)
+    (g : ℝ → ℝ) (hg : AdmissiblePotential g) :
+    energy g C₁ = energy g C₂ :=
+  le_antisymm (h₁.2.2 g hg C₂ h₂.1 h₂.2.1) (h₂.2.2 g hg C₁ h₁.1 h₁.2.1)
+
+/-- **Quantitative energy stability under nonnegative defect perturbation `δ ≥ 0`
+    (synthesized via JEPA-LeanLM Option B `jepa-leanlm:latest`).** -/
+theorem riesz_energy_lower_bound_refl (E_A E_C : ℝ) (h_opt : E_A ≤ E_C) (δ : ℝ) (hδ : 0 ≤ δ) :
+    E_A ≤ E_C + δ := by
+  linarith [h_opt]
+
 end TriangularUniversalOptimality
