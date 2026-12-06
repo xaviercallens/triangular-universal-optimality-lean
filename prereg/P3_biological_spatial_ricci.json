@@ -1,0 +1,25 @@
+{
+  "id": "P3",
+  "stage": "preregistration, committed alongside physics/p3_biological_spatial_ricci.py (Tier X consistency & Organon Biosymbolicum cross-repo bridge)",
+  "question": "Do real human 2D spatial transcriptomics capture/tissue configurations (10x Visium hexagonal A2 array with biological tissue cutouts vs 100um ST square Z2 array) respect the D2 energy bound across 7 completely monotone potentials, and does local Delaunay Balanced Forman curvature (Topping et al. ICLR 2022) track hexatic order |psi6| and local D2 Riesz/Gaussian energy excess under biological disorder?",
+  "data": {
+    "CSCC_P4_VIS": "NCBI GEO GSE144239 / GSM4565823_P4_rep1_tissue_positions_list.csv.gz (human cutaneous SCC, 10x Visium hexagonal array, 4992 array spots; full array + in-tissue subset; SHA-256 verified live).",
+    "CSCC_P6_VIS": "NCBI GEO GSE144239 / GSM4565825_P6_rep1_tissue_positions_list.csv.gz (human cutaneous SCC, 10x Visium hexagonal array, 4992 array spots; full array + in-tissue subset; SHA-256 verified live).",
+    "HER2_H1_ST": "Zenodo 4751624 / almaan/her2st@85df7411b987a7dec3feff9718b869a7a82091ec data/ST-spotfiles/H1_selection.tsv (human HER2+ breast tissue, 100um square ST array, 613 spots; SHA-256 verified live)."
+  },
+  "estimator": "Voronoi density estimator (matching P2 headline) with per-potential C1 calibration tolerance (3 x max |gap| over 20 random triangular-patch orientations/offsets) and cutoff R_c = 6.0 (R_c = 4.0 for smaller HER2_H1_ST slice) in density-1 units. Exact A2 lattice closed form via Epstein zeta (mpmath) cross-checked against direct summation.",
+  "predictions": {
+    "D2_bound_on_full_visium_array": "Full 10x Visium hexagonal arrays (CSCC_P4_VIS, CSCC_P6_VIS) sit within +/- tol of the ideal A2 lattice energy (|gap| near 0, |psi6| near 1.0).",
+    "D2_bound_on_square_her2st": "Real human HER2_H1_ST (square Z2 capture geometry) sits strictly ABOVE the A2 lower bound (+gap > tol), with Riesz s=4 gap near the theoretical square-vs-triangular +4.21% excess.",
+    "D2_bound_on_in_tissue_cutouts": "Biological in-tissue subsets with real tissue-margin cutouts/vacancies respect the D2 lower bound (gap >= -tol) on all interior spots (illustrating D2 + D3 vacancy behavior).",
+    "ricci_curvature_bridge": "Under seeded biological tissue-disorder perturbations (sigma in {0.05, 0.10, 0.20} on real Visium in-tissue geometry), interior vertex-averaged Balanced Forman curvature (excluding convex hull + 1-hop margin) correlates POSITIVELY with local |psi6| and NEGATIVELY with local Gaussian/Riesz excess over A2 (200-permutation null p < 0.05)."
+  },
+  "controls": {
+    "C1_perfect_lattice": "20 random orientations/offsets of ideal A2 patch matching N and aspect ratio; calibrates per-potential tol = 3 * max |gap|.",
+    "C2_jittered_lattice": "Gaussian jitter sigma in {0.05, 0.10, 0.20}: gap > tol and strictly increasing with sigma.",
+    "C3_square_lattice": "Square lattice patch: gap > tol (Riesz s=4 near +4.21%).",
+    "C4_density_mismatch": "Evaluating real data against lattice at density 1.3 * rho_hat must violate at least one potential (gap < -tol), proving the test can fail.",
+    "C5_permutation_null_200": "200 label permutations on vertex-level (Balanced Forman, |psi6|, local excess) to compute exact empirical p = (1 + #{|null| >= |obs|}) / 201."
+  },
+  "what_a_pass_does_not_mean": "Tier X exploratory consistency evidence only. Does NOT validate the upstream Lean proof, does NOT claim biological cells interact via completely monotone potentials, and makes ZERO clinical, diagnostic, prognostic, or therapeutic claims."
+}

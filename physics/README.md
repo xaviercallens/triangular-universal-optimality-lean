@@ -111,7 +111,19 @@ unresolved. See `results/ubound_*.json` and the
 python3 physics/skyrmion_check.py                                              # P1, as preregistered
 python3 physics/skyrmion_check.py --tol-mode per-potential --seed 20261012 --tag P1b
 python3 physics/skyrmion_check.py --tol-mode per-potential --seed 20261013 --density voronoi --tag P2   # headline
+PYTHONHASHSEED=0 python3 physics/p3_biological_spatial_ricci.py                # P3: human spatial arrays + Ricci bridge
 ```
+
+## Physical use case P3: human spatial transcriptomics arrays & Discrete Balanced Forman bridge (Tier X)
+
+**Status: Tier X exploratory consistency check (`gate: PASS`, `0` problems, zero clinical claims).** Preregistered in [`prereg/P3_biological_spatial_ricci.json`](../prereg/P3_biological_spatial_ricci.json), code in [`physics/p3_biological_spatial_ricci.py`](p3_biological_spatial_ricci.py), output in [`physics/results/P3_biological_spatial_ricci.json`](results/P3_biological_spatial_ricci.json).
+
+- **Real public human spatial transcriptomics coordinates (SHA-256 verified live):**
+  - `CSCC_P4_VIS` & `CSCC_P6_VIS` (NCBI GEO `GSE144239` / `GSM4565823` & `GSM4565825`, 10x Visium hexagonal $A_2$ capture array, `n = 4,992` spots each): `gauss_a1_gap = +0.0000`, `riesz_s4_gap = +0.0011`, interior $|\psi_6| = 0.9826 / 0.9814$, interior 5–7 defects `2.7% / 3.0%` — respecting the `D2` bound across all 7 potentials and all `C1`–`C4` controls.
+  - `HER2_H1_ST` (`Zenodo 4751624` / `almaan/her2st@85df7411`, `100 µm` square $\mathbb{Z}^2$ ST tissue slice, `n = 613` spots): `riesz_s4_gap = +0.0631` (`+6.31%`), `gauss_a1_gap = +0.1923`, interior $|\psi_6| = 0.1123$ — strictly above the $A_2$ bound (exceeding the `+4.21%` infinite square-lattice gap due to real irregular tissue boundaries).
+- **Honest negative/opposite-sign finding on the planar Delaunay Balanced Forman bridge (`CSCC_P4_VIS` in-tissue mask under jitter $\sigma \in \{0.05, 0.10, 0.20\}$, `200` permutations):**
+  - Because every interior edge of a planar Delaunay triangulation shares exactly `t = 2` triangles (zero 4-cycles), a regular degree-6 $A_2$ lattice sits at exact `BF = 2/6 + 2/6 - 2 + 4/6 + 2/6 = -1/3 ≈ -0.3333`. Increasing disorder introduces degree-5 and degree-4 vertices (`BF > -1/3`) that lift vertex-averaged `BF` (`-0.306 → -0.239 → -0.035`) and produce a **positive** Spearman correlation with local Riesz `s = 4` excess (`ρ = +0.214`, `perm_p_200 = 0.0050` at $\sigma = 0.20$) — the **opposite** sign of the naive pre-registered expectation!
+  - **Lesson learned:** On planar Delaunay triangulations, discrete Gauss–Bonnet curvature $\propto (6 - d_i)$ separates degree-5 (positive excess) from degree-7 (negative excess) disclinations, whereas non-planar kNN / expression-weighted biological graphs are required for Balanced Forman / Ollivier-Ricci to detect triangle-poor ($t = 0$) compartment bottlenecks.
 
 This needs numpy, scipy and mpmath, and takes about 20 s.
 
