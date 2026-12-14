@@ -1,0 +1,6 @@
+# producer compile 2026-12-14T12:02:18+01:00, Lean 4.34.1, Mathlib d13f23b7, cores 2,3
+'TriangularPeriodic.upEnergy_gauss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.covolume_latticeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.periodic_minSep_eq_of_upEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 32.30 s
+exit 0

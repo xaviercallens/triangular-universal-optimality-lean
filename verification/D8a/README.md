@@ -32,3 +32,10 @@ les cosets (ici l'hypothèse d'égalité porte sur les sommes de cosets, pas sur
 périodique » ; D8b (déficit LP, force de la première couche) et D8c (démonstration de `h_pack`). Le statut de `PeriodicMaxPackingUnique`
 (vrai en dimension 2, cité Tier L : Thue / Fejes Tóth) n'est pas démontré ici ; un relecteur humain doit confirmer que l'énoncé formel
 traduit bien la littérature (covolume = n, séparation ≥ triMinDist). Aucune promotion de tier par une IA seule.
+
+## Tours de boucle 1 et 2 (14 déc., workflow, producteur ≠ vérificateur, recompilés par le lead)
+- `PeriodicDensity.lean` (G1) : `ofZLattice_upDensityOne`, `periodic_upLocallyFinite` (DensityOne et LocallyFinite au sens d'upstream, définitions copiées mot pour mot sous `Up*`).
+- `PeriodicVacancy.lean` (G2) : `vacancy_not_periodic` (A \ {0} n'est la carrier d'aucune `PeriodicConfig`), contrôle positif `periodicA_carrier_eq`.
+- `PeriodicEnergyBridge.lean` (G4) : `upEnergy_gauss_eq` : l'`energy` (liminf) d'upstream d'une carrier périodique de covolume n vaut `(1/n)·Σ exp(-πα d²)` pour tout α > 0 ; `periodic_minSep_eq_of_upEnergy` : l'hypothèse d'égalité d'énergies d'upstream avec celles de `A` le long de α_k → ∞ donne `minSep = triMinDist`.
+- G3 : `scripts/audit_upstream_cone.py`, `docs/UPSTREAM_CERTIFICATE_AND_ADEQUACY_AUDIT.md` : pas de borne stricte G_α > f_α en amont (grep).
+Toujours **non fait** : D8b (borne de première couche, hypothèse ou preuve), D8c (`h_pack`) ; fidélité des énoncés à relire par un humain (les définitions `Up*` sont des copies, pas des imports : le module amont `Energy.Basic` n'est pas construit ici). Aucune promotion de tier.

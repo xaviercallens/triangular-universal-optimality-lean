@@ -10,7 +10,7 @@ Règles : cœurs 2,3 (`taskset`), aucun axiome personnalisé, résultats externe
 | G1 | `DensityOne` d'upstream pour la `carrier` d'un `ofZLattice` de covolume n (comptage de points : `ZLattice` de Mathlib) | opus (difficile) | théorème compilé, 0 sorry, axiomes standard ; sinon blocage précis | **fait** (tour 1, opus ; vérifié par sonnet puis recompilé par le lead) : `ofZLattice_upDensityOne`, `periodic_upLocallyFinite` ; définitions Up* copiées mot pour mot d'upstream |
 | G2 | contrôle négatif : `A \ {0}` n'est la `carrier` d'aucune `PeriodicConfig` (argument de cosets : Λ ⊆ A, 0 ∉ carrier) | sonnet (moyen) | idem | **fait** : `vacancy_not_periodic`, contrôle positif `periodicA_carrier_eq` |
 | G3 | audit amont : `scripts/audit_upstream_cone.py` + rapport (dépendances de `universal_energy_minimum`, présence d'une borne de première couche G_α > f_α pour D8b) | sonnet | script exécuté, rapport sourcé (chemins:lignes) | **fait** : aucune borne stricte G_α > f_α en amont (grep) → G5 devra la prouver ou la prendre en hypothèse ; centrage à 0 de l'énergie à traiter en G4 |
-| G4 | pont `energy` (liminf d'upstream) = somme de cosets pour une `carrier` périodique | opus | dépend de G1 | **ouvert** (G1 fait) |
+| G4 | pont `energy` (liminf d'upstream) = somme de cosets pour une `carrier` périodique | opus | dépend de G1 | **fait** (tour 2, opus ; vérifié par sonnet, recompilé par le lead) : `upEnergy_gauss_eq` pour tout α > 0, `covolume_latticeA = 1`, `periodic_minSep_eq_of_upEnergy` |
 | G5 | D8b : identité de déficit LP + première couche stricte | opus | dépend de G3 | bloqué par G3 |
 | G6 | D8c : démonstration de `h_pack` (Fejes Tóth, Voronoï) | — | long, non engagé | différé |
 
