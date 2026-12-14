@@ -1,0 +1,2 @@
+'TriangularPeriodic.vacancy_not_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.periodicA_carrier_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

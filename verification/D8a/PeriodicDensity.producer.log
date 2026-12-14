@@ -1,0 +1,4 @@
+'TriangularPeriodic.lattice_count_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.coset_count_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.ofZLattice_upDensityOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.ofZLattice_upLocallyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
