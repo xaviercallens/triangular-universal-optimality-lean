@@ -24,7 +24,7 @@ section Laplace
 
 variable {ι : Type*}
 
-private lemma summable_of_ge_one (d : ι → ℝ) (hs : Summable fun i => Real.exp (-π * (d i) ^ 2))
+lemma summable_of_ge_one (d : ι → ℝ) (hs : Summable fun i => Real.exp (-π * (d i) ^ 2))
     {α : ℝ} (hα : 1 ≤ α) : Summable fun i => Real.exp (-π * α * (d i) ^ 2) := by
   refine Summable.of_nonneg_of_le (fun i => (Real.exp_pos _).le) (fun i => ?_) hs
   apply Real.exp_le_exp.2

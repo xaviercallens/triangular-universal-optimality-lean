@@ -3,7 +3,3 @@ lean/Triangular/HighAlphaSeparation.lean:143:8: warning: declaration uses `sorry
 'TriangularPeriodic.separation_rigidity_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriangularPeriodic.ctl_two_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TriangularPeriodic.ctl_sorry' depends on axioms: [sorryAx]
-
-real	0m15.495s
-user	0m14.034s
-sys	0m4.784s

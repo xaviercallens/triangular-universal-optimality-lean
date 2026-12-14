@@ -18,9 +18,17 @@ Mathlib d13f23b7 sur les cœurs 2,3 (`HighAlphaSeparation.log`, 15 s) :
   distance non nulle r > 0 est atteinte et `-(1/(πα)) log Σ exp(-πα‖v_i-v_j+l‖²) → r²` (Lemme 3.1 de Faulhuber–Petersen,
   démontré ici, pas supposé).
 
-**Pas fait** : le lien `PeriodicConfig` (sous-groupe discret) ↔ `IsZLattice` (même objet dans le plan, non formalisé),
-le contrôle positif « A est périodique, minSep A = √(2/√3) » ; la densité un (covolume) ; l'identification de `energy`
-(liminf d'upstream) avec la somme sur les cosets ; `periodic_universal_minimizer_minSep_eq` ; l'étape d'empilement
-planaire (Thue / Fejes Tóth), qui restera une hypothèse explicite `h_pack`. Ces points sont [Tier L] (arXiv:2611.06278) : cités, non re-prouvés.
-Le résultat ci-dessus n'est PAS le théorème de Faulhuber–Petersen ; c'est son lemme analytique (leur Lemme 3.1 sans la géométrie).
-Aucune promotion de tier par une IA seule.
+**Ajouté ensuite (PR #6)** — mêmes garanties (journaux `*.log`, 0 erreur, 0 `sorryAx`) :
+- `PeriodicTriangular.lean` : `ofZLattice` (un ℤ-réseau + cosets distincts donne un `PeriodicConfig`) ; `latticeA` = ℤ-span de
+  `triangularPoint (1,0)`, `(0,1)`, ℤ-réseau du plan, d'ensemble sous-jacent `A` d'upstream (`mem_latticeA`, `periodicA_carrier`) ;
+  **contrôle positif** `triangular_decay_rate` : le taux de décroissance gaussien de A vaut `triMinDist² = 2/√3`.
+- `PeriodicRigidity.lean` : `periodic_minSep_eq` : si l'énergie de paires normalisée (1/n)·Σ de C égale celle de A le long de
+  α_k → ∞ (α_k ≥ 1), alors la séparation minimale de C est `triMinDist = √(2/√3)`.
+- `PeriodicUnique.lean` : `CongruentToA`, `PeriodicMaxPackingUnique` (énoncé de Thue / Fejes Tóth, **hypothèse `h_pack`, jamais un axiome**),
+  `periodic_unique_of_packing` : sous `h_pack`, une telle C est congruente à A. [Tier L] pour `h_pack`, le reste est vérifié par le noyau.
+
+**Pas fait** : la densité un (covolume) comme *conséquence* ; l'identification de `energy` (liminf d'upstream) avec la somme sur
+les cosets (ici l'hypothèse d'égalité porte sur les sommes de cosets, pas sur `energy`) ; le contrôle négatif « A \ {0} n'est pas
+périodique » ; D8b (déficit LP, force de la première couche) et D8c (démonstration de `h_pack`). Le statut de `PeriodicMaxPackingUnique`
+(vrai en dimension 2, cité Tier L : Thue / Fejes Tóth) n'est pas démontré ici ; un relecteur humain doit confirmer que l'énoncé formel
+traduit bien la littérature (covolume = n, séparation ≥ triMinDist). Aucune promotion de tier par une IA seule.

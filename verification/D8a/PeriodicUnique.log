@@ -1,0 +1,2 @@
+'TriangularPeriodic.periodic_unique_of_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.sep_of_pairDist' depends on axioms: [propext, Classical.choice, Quot.sound]
