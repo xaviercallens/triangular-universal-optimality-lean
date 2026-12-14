@@ -1,0 +1,9 @@
+lean/Triangular/PeriodicEnergy.lean:69:22: warning: This simp argument is unused:
+  norm_norm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TriangularPeriodic.summable_gauss_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.summable_gauss_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
