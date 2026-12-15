@@ -1,0 +1,7 @@
+'TriangularPeriodic.upEnergy_gauss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.covolume_latticeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.periodic_minSep_eq_of_upEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.442s
+user	0m41.071s
+sys	0m4.788s

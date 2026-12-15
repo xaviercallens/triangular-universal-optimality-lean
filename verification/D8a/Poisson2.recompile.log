@@ -1,0 +1,8 @@
+'TriangularPeriodic.Poisson2.tsum_shift_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.Poisson2.summable_qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.Poisson2.poisson2_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.Poisson2.T2_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.Poisson2.T2_inversion_1D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.Poisson2.T2_inversion_without_factor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,22 @@
+{
+  "id": "D8a",
+  "stage": "preregistration, committed before any D8a Lean file is written",
+  "source": "Faulhuber-Petersen, arXiv:2611.06278, Section 3 (Route I, Theorem 1.2(A)); Tier L, cited, not re-proved here",
+  "assessment_before_work": {
+    "core": "Laplace asymptotics: for distances d_i >= r > 0 with a minimum attained and sum exp(-pi d_i^2) finite, -(1/(pi a)) log sum exp(-pi a d_i^2) -> r^2 as a -> infinity. Pure analysis, no lattice geometry.",
+    "not_in_this_stage": "PeriodicConfig covolume bridge, density one of a periodic set, identification of upstream's liminf energy with the coset sum, and the planar packing step (Thue / Fejes Toth), which stays an explicit hypothesis."
+  },
+  "hypotheses": {
+    "H1": "TriangularPeriodic.gauss_sum_asymptotic: the Laplace limit above, for any index type.",
+    "H2": "separation_rigidity_abstract: if two such families have equal gaussian sums along a sequence a_k -> infinity, their minimum distances are equal.",
+    "H3 (stretch, not promised)": "PeriodicConfig definition with a basis, minSep > 0, and the coset-sum formula for periodic energy."
+  },
+  "controls": {
+    "positive": "a two-point family d = (1, 2) gives limit 1; a finite family is summable.",
+    "negative": "dropping the attained-minimum hypothesis: d_i = 1 + 1/i has infimum 1 not attained; the lemma is stated with attainment so the hypothesis cannot be dropped silently (no claim made about the limit there)."
+  },
+  "prior_probability": "H1 ~85%, H2 ~90%, H3 ~35%",
+  "kill_criterion": "H1 fails if the squeeze needs more than tsum_le_tsum and Real.log monotonicity; then report and stop. H3 is abandoned if the covolume/density bridge needs measure theory absent in Mathlib d13f23b7.",
+  "evidence_kind": "Lean kernel, axiom whitelist {propext, Classical.choice, Quot.sound}; no custom axiom; external results enter only as hypotheses",
+  "tier_rules": "[Tier A] only for kernel-checked statements; Faulhuber-Petersen results [Tier L]; no tier promotion by an AI alone"
+}

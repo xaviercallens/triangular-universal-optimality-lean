@@ -1,0 +1,724 @@
+Modules declarant universal_energy_minimum sous OAI/Analysis/Triangular: ['OAI.Analysis.Triangular.Energy.Universal']
+
+Racine: OAI.Analysis.Triangular.Energy.Universal | modules dans le cone: 227 | imports externes distincts: ['Mathlib', 'Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation', 'Mathlib.Tactic.FieldSimp', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum', 'Mathlib.Tactic.Positivity', 'Mathlib.Tactic.Ring']
+
+== Comptes par classe ==
+  Fourier-Poisson          27
+  numerical-certificate    163
+  structural               37
+
+== Comptes par sous-repertoire de Triangular ==
+  (racine)       1
+  Auxiliary      5
+  Certificate    17
+  Construction   40
+  Energy         15
+  Envelope       17
+  Lattice        1
+  Schwartz       10
+  Signs          56
+  Taylor         65
+
+== Declarations de haut niveau dans le cone ==
+  abbrev     19
+  def        3361
+  lemma      4785
+  structure  6
+  theorem    37
+
+== Marqueurs de confiance dans le cone ==
+  \bsorry\b              0
+  ^\s*axiom\s            0
+  native_decide          0
+  decide \+kernel        3236
+  Lean\.ofReduceBool     0
+
+== Arbre des modules (imports OAI, premiere occurrence developpee; * = deja vu) ==
+T.Energy.Universal [Fourier-Poisson]
+  T.Energy.Gaussian [Fourier-Poisson]
+    T.Energy.Definitions [Fourier-Poisson]
+      T.Basic [structural]
+      T.Energy.Basic [Fourier-Poisson]
+    T.Energy.GaussianPoisson [Fourier-Poisson]
+      T.Energy.PairPoisson [Fourier-Poisson]
+        T.Energy.LatticePoisson [Fourier-Poisson]
+          T.Energy.Theta [Fourier-Poisson]
+          T.Envelope.Analytic [numerical-certificate]
+            T.Certificate.WaveIntervals [numerical-certificate]
+              T.Basic [structural] *
+            T.Envelope.Basic [numerical-certificate]
+          T.Lattice.LatticeGeometry [numerical-certificate]
+            T.Basic [structural] *
+            T.Energy.Mixtures [Fourier-Poisson]
+              T.Energy.Basic [Fourier-Poisson] *
+          T.Schwartz.FourierPair [Fourier-Poisson]
+            T.Schwartz.FourierCLM [Fourier-Poisson]
+              T.Schwartz.SpectralCLM [Fourier-Poisson]
+                T.Schwartz.TailSpectral [Fourier-Poisson]
+                  T.Certificate.WaveIntervals [numerical-certificate] *
+            T.Schwartz.InputCLM [Fourier-Poisson]
+              T.Schwartz.SpectralCLM [Fourier-Poisson] *
+            T.Schwartz.Realness [Fourier-Poisson]
+              T.Schwartz.Regularity [Fourier-Poisson]
+                T.Schwartz.Gaussian [Fourier-Poisson]
+                  T.Certificate.WaveIntervals [numerical-certificate] *
+      T.Schwartz.GaussianPair [Fourier-Poisson]
+        T.Construction.Normalization [structural]
+          T.Schwartz.FourierPair [Fourier-Poisson] *
+          T.Signs.FarSigns [numerical-certificate]
+            T.Construction.FarCurvature [structural]
+              T.Construction.ActualInterpolation [numerical-certificate]
+                T.Construction.FiniteInterpolation [structural]
+                  T.Construction.FiniteAssembly [structural]
+                    T.Construction.FiniteProjection [numerical-certificate]
+                      T.Construction.TailCoordinates [structural]
+                        T.Construction.FiniteCoordinates [structural]
+                          T.Construction.DirectCoordinates [structural]
+                            T.Construction.DirectWaveJets [structural]
+                              T.Construction.FiniteJets [structural]
+                                T.Certificate.WaveIntervals [numerical-certificate] *
+                              T.Construction.NodeJets [structural]
+                                T.Certificate.WaveIntervals [numerical-certificate] *
+                              T.Construction.TailEnumeration [numerical-certificate]
+                                T.Construction.PeriodicJets [structural]
+                                  T.Certificate.WaveIntervals [numerical-certificate] *
+                                T.Envelope.EnvelopeBoxes [numerical-certificate]
+                                  T.Envelope.Analytic [numerical-certificate] *
+                              T.Taylor.WaveFunction [numerical-certificate]
+                                T.Construction.CurvatureBoxes [structural]
+                                  T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                  T.Envelope.EnvelopeWaves [numerical-certificate]
+                                    T.Certificate.WaveExpData [numerical-certificate]
+                                      T.Certificate.WaveIntervals [numerical-certificate] *
+                                  T.Taylor.TaylorPhase [numerical-certificate]
+                                    T.Taylor.Taylor [numerical-certificate]
+                                      T.Certificate.WaveIntervals [numerical-certificate] *
+                                T.Schwartz.FourierCLM [Fourier-Poisson] *
+                                T.Schwartz.InputCLM [Fourier-Poisson] *
+                                T.Taylor.FiniteTaylorIdentity [numerical-certificate]
+                                  T.Taylor.Taylor [numerical-certificate] *
+                            T.Construction.NormalizedJets [structural]
+                              T.Taylor.CoefficientSpectral [numerical-certificate]
+                                T.Construction.ActualInput [structural]
+                                  T.Construction.ActualCorrection [numerical-certificate]
+                                    T.Certificate.ParamActual [numerical-certificate]
+                                      T.Certificate.PolytopeInterval [numerical-certificate]
+                                        T.Auxiliary.Bernstein [structural]
+                                          T.Basic [structural] *
+                                        T.Certificate.Polytope [numerical-certificate]
+                                          T.Certificate.Param [numerical-certificate]
+                                            T.Construction.RepetitionOperators [structural]
+                                              T.Construction.BlockOperators [structural]
+                                                T.Certificate.Inverse [numerical-certificate]
+                                                  T.Certificate.JetMatrix [numerical-certificate]
+                                                    T.Certificate.WaveJetsData [numerical-certificate]
+                                                      T.Certificate.WaveExpData [numerical-certificate] *
+                                                  T.Certificate.MatrixInterval [numerical-certificate]
+                                                    T.Auxiliary.MatrixNorm [structural]
+                                                      T.Basic [structural] *
+                                                    T.Certificate.WaveIntervals [numerical-certificate] *
+                                                T.Construction.L1Matrix [structural]
+                                                  T.Auxiliary.MatrixNorm [structural] *
+                                                  T.Construction.L1Kernel [structural]
+                                                    T.Basic [structural] *
+                                                T.Envelope.KernelBounds [numerical-certificate]
+                                                  T.Construction.TailJetVector [structural]
+                                                    T.Envelope.JetEnvelopeAnalytic [numerical-certificate]
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                    T.Schwartz.SpectralEnvelope [Fourier-Poisson]
+                                                      T.Auxiliary.IntegralBounds [structural]
+                                                        T.Basic [structural] *
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                      T.Schwartz.SpectralCLM [Fourier-Poisson] *
+                                                  T.Envelope.EnvelopeSums [numerical-certificate]
+                                                    T.Envelope.EnvelopeNorms [numerical-certificate]
+                                                      T.Construction.PeriodicJets [structural] *
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                      T.Envelope.EnvelopeNorm0 [numerical-certificate]
+                                                        T.Certificate.JetMatrix [numerical-certificate] *
+                                                      T.Envelope.EnvelopeNorm1 [numerical-certificate]
+                                                        T.Certificate.JetMatrix [numerical-certificate] *
+                                                      T.Envelope.EnvelopeNorm2 [numerical-certificate]
+                                                        T.Certificate.JetMatrix [numerical-certificate] *
+                                                    T.Envelope.EnvelopePsiB [numerical-certificate]
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                      T.Envelope.EnvelopeWaves [numerical-certificate] *
+                                                    T.Envelope.EnvelopePsiC [numerical-certificate]
+                                                      T.Construction.PeriodicJets [structural] *
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                      T.Envelope.EnvelopeWaves [numerical-certificate] *
+                                                    T.Envelope.EnvelopePsiD [numerical-certificate]
+                                                      T.Construction.PeriodicJets [structural] *
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                      T.Envelope.EnvelopeWaves [numerical-certificate] *
+                                                    T.Envelope.EnvelopeSumsBase [numerical-certificate]
+                                                      T.Envelope.EnvelopeBoxes [numerical-certificate] *
+                                                  T.Envelope.TailEnvelopeSeries [numerical-certificate]
+                                                    T.Construction.TailEnumeration [numerical-certificate] *
+                                                    T.Envelope.EnvelopeSumsBase [numerical-certificate] *
+                                                    T.Envelope.JetEnvelopeAnalytic [numerical-certificate] *
+                                                    T.Schwartz.SpectralCLM [Fourier-Poisson] *
+                                              T.Construction.RepetitionBound [numerical-certificate]
+                                                T.Construction.Repetition [numerical-certificate]
+                                                  T.Envelope.KernelBounds [numerical-certificate] *
+                                    T.Certificate.ParamNorm [numerical-certificate]
+                                      T.Certificate.ParamA [numerical-certificate]
+                                        T.Certificate.ParamU [numerical-certificate]
+                                          T.Certificate.ParamRHS [numerical-certificate]
+                                            T.Certificate.ParamInterval [numerical-certificate]
+                                              T.Certificate.Inverse [numerical-certificate] *
+                                      T.Certificate.ParamNormBase [numerical-certificate]
+                                        T.Certificate.PolytopeInterval [numerical-certificate] *
+                                    T.Certificate.TargetInterval [numerical-certificate]
+                                      T.Envelope.TargetEnvelope [numerical-certificate]
+                                        T.Construction.L1Kernel [structural] *
+                                        T.Envelope.KernelBounds [numerical-certificate] *
+                                    T.Construction.ConcreteSchur [structural]
+                                      T.Construction.RepetitionOperators [structural] *
+                                      T.Construction.Schur [structural]
+                                        T.Basic [structural] *
+                                T.Taylor.VariationBound [numerical-certificate]
+                                  T.Envelope.EnvelopeNorms [numerical-certificate] *
+                                  T.Envelope.EnvelopeSumsBase [numerical-certificate] *
+                                  T.Schwartz.SpectralCLM [Fourier-Poisson] *
+                                T.Taylor.WaveFunction [numerical-certificate] *
+                        T.Construction.SpectralProduct [Fourier-Poisson]
+                          T.Construction.SpectralJetBridge [Fourier-Poisson]
+                            T.Construction.NormalizedJets [structural] *
+                  T.Construction.FiniteSystem [structural]
+                    T.Certificate.Inverse [numerical-certificate] *
+                  T.Construction.FiniteTargetBridge [structural]
+                    T.Construction.ActualCorrection [numerical-certificate] *
+                  T.Construction.TailInterpolation [structural]
+                    T.Construction.ActualTail [structural]
+                      T.Construction.ActualInput [structural] *
+                    T.Construction.TailCoordinates [structural] *
+              T.Construction.CurvatureEnvelope [structural]
+                T.Construction.CurvatureAnalytic [structural]
+                  T.Construction.AtomicCurvature [structural]
+                    T.Basic [structural] *
+                  T.Construction.CurvatureBoxes [structural] *
+                  T.Envelope.TailEnvelopeSeries [numerical-certificate] *
+                T.Construction.CurvatureSums [numerical-certificate]
+                  T.Envelope.EnvelopeNorms [numerical-certificate] *
+                  T.Envelope.EnvelopeSumsBase [numerical-certificate] *
+                  T.Taylor.CurvatureData00 [numerical-certificate]
+                    T.Construction.CurvatureBoxes [structural] *
+                  T.Taylor.CurvatureData01 [numerical-certificate]
+                    T.Construction.CurvatureBoxes [structural] *
+                  T.Taylor.CurvatureData10 [numerical-certificate]
+                    T.Construction.CurvatureBoxes [structural] *
+                  T.Taylor.CurvatureData11 [numerical-certificate]
+                    T.Construction.CurvatureBoxes [structural] *
+                T.Taylor.CoefficientSpectral [numerical-certificate] *
+              T.Signs.SineGridAnalytic [numerical-certificate]
+                T.Signs.SineGridDefs [numerical-certificate]
+                  T.Signs.SineBarrierBase [numerical-certificate]
+                    T.Certificate.WaveIntervals [numerical-certificate] *
+            T.Signs.NearSigns [numerical-certificate]
+              T.Signs.ExceptionalComparison [numerical-certificate]
+                T.Signs.ExceptionalSign0 [numerical-certificate]
+                  T.Signs.ExceptionalInterval [numerical-certificate]
+                    T.Signs.Exceptional [numerical-certificate]
+                      T.Auxiliary.PolynomialShift [structural]
+                        T.Basic [structural] *
+                      T.Certificate.Param [numerical-certificate] *
+                      T.Taylor.Taylor [numerical-certificate] *
+                    T.Taylor.TaylorRows00 [numerical-certificate]
+                      T.Taylor.TaylorRowsBase [numerical-certificate]
+                        T.Certificate.PolytopeInterval [numerical-certificate] *
+                        T.Taylor.TaylorSpectrum [numerical-certificate]
+                          T.Certificate.ParamA [numerical-certificate] *
+                          T.Taylor.Taylor [numerical-certificate] *
+                        T.Taylor.TaylorWave00 [numerical-certificate]
+                          T.Taylor.TaylorWave000 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate]
+                              T.Certificate.WaveExpData [numerical-certificate] *
+                              T.Taylor.TaylorExp [numerical-certificate]
+                                T.Taylor.TaylorExp00 [numerical-certificate]
+                                  T.Taylor.TaylorPhase [numerical-certificate] *
+                                T.Taylor.TaylorExp01 [numerical-certificate]
+                                  T.Taylor.TaylorPhase [numerical-certificate] *
+                                T.Taylor.TaylorExp10 [numerical-certificate]
+                                  T.Taylor.TaylorPhase [numerical-certificate] *
+                                T.Taylor.TaylorExp11 [numerical-certificate]
+                                  T.Taylor.TaylorPhase [numerical-certificate] *
+                          T.Taylor.TaylorWave001 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave002 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave003 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave004 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave005 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave006 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                        T.Taylor.TaylorWave01 [numerical-certificate]
+                          T.Taylor.TaylorWave010 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave011 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave012 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave013 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave014 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave015 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave016 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                        T.Taylor.TaylorWave10 [numerical-certificate]
+                          T.Taylor.TaylorWave100 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave101 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave102 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave103 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave104 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave105 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave106 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                        T.Taylor.TaylorWave11 [numerical-certificate]
+                          T.Taylor.TaylorWave110 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave111 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave112 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave113 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave114 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave115 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                          T.Taylor.TaylorWave116 [numerical-certificate]
+                            T.Taylor.TaylorWave [numerical-certificate] *
+                T.Signs.ExceptionalSign1 [numerical-certificate]
+                  T.Signs.ExceptionalInterval [numerical-certificate] *
+                T.Signs.ExceptionalSign2 [numerical-certificate]
+                  T.Signs.ExceptionalInterval [numerical-certificate] *
+                T.Signs.ExceptionalSign3 [numerical-certificate]
+                  T.Signs.ExceptionalInterval [numerical-certificate] *
+              T.Signs.OrdinaryComparison [numerical-certificate]
+                T.Signs.DeletedAccuracy [numerical-certificate]
+                  T.Construction.CoefficientAddition [structural]
+                    T.Construction.ActualInterpolation [numerical-certificate] *
+                    T.Construction.FinitePairBridge [structural]
+                      T.Taylor.CoefficientSpectral [numerical-certificate] *
+                  T.Construction.CurvatureEnvelope [structural] *
+                  T.Taylor.FiniteTaylorError [numerical-certificate]
+                    T.Construction.FiniteAssembly [structural] *
+                    T.Construction.FinitePairBridge [structural] *
+                    T.Construction.FiniteRemainder [structural]
+                      T.Construction.CurvatureAnalytic [structural] *
+                      T.Signs.DeletedJets [numerical-certificate]
+                        T.Signs.DeletedExponential [numerical-certificate]
+                          T.Auxiliary.ExponentialTail [structural]
+                            T.Certificate.WaveIntervals [numerical-certificate] *
+                        T.Signs.DeletedQuotient [numerical-certificate]
+                          T.Certificate.WaveIntervals [numerical-certificate] *
+                      T.Signs.RemainderPre [numerical-certificate]
+                        T.Signs.RemainderSums0 [numerical-certificate]
+                          T.Signs.RemainderData0 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate]
+                              T.Construction.CurvatureBoxes [structural] *
+                              T.Taylor.TaylorRowsBase [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate]
+                              T.Taylor.TaylorPhase [numerical-certificate] *
+                        T.Signs.RemainderSums1 [numerical-certificate]
+                          T.Signs.RemainderData1 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                        T.Signs.RemainderSums2 [numerical-certificate]
+                          T.Signs.RemainderData2 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                        T.Signs.RemainderSums3 [numerical-certificate]
+                          T.Signs.RemainderData3 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                        T.Signs.RemainderSums4 [numerical-certificate]
+                          T.Signs.RemainderData4 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                        T.Signs.RemainderSums5 [numerical-certificate]
+                          T.Signs.RemainderData5 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                        T.Signs.RemainderSums6 [numerical-certificate]
+                          T.Signs.RemainderData6 [numerical-certificate]
+                            T.Signs.RemainderBoxes [numerical-certificate] *
+                            T.Signs.RemainderNorm [numerical-certificate] *
+                      T.Taylor.CoefficientSpectral [numerical-certificate] *
+                T.Signs.GaussianDeleted [numerical-certificate]
+                  T.Construction.ActualInterpolation [numerical-certificate] *
+                  T.Signs.DeletedQuotient [numerical-certificate] *
+                T.Signs.Signs00 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                  T.Taylor.TaylorRows00 [numerical-certificate] *
+                T.Signs.Signs01 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows01 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs02 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows02 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs03 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows03 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs04 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows04 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs05 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows05 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs06 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows06 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs10 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows10 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs11 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows11 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs12 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows12 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs13 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows13 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs14 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows14 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs15 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows15 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+                T.Signs.Signs16 [numerical-certificate]
+                  T.Signs.SignBase [numerical-certificate] *
+                  T.Taylor.TaylorRows16 [numerical-certificate]
+                    T.Taylor.TaylorRowsBase [numerical-certificate] *
+            T.Signs.SineGlobal [numerical-certificate]
+              T.Signs.SineGridAnalytic [numerical-certificate] *
+              T.Signs.SineGridChecks [numerical-certificate]
+                T.Signs.SineGrid0 [numerical-certificate]
+                  T.Signs.SineGridDefs [numerical-certificate] *
+                T.Signs.SineGrid1 [numerical-certificate]
+                  T.Signs.SineGridDefs [numerical-certificate] *
+                T.Signs.SineGrid2 [numerical-certificate]
+                  T.Signs.SineGridDefs [numerical-certificate] *
+              T.Signs.SineGridCover [numerical-certificate]
+                T.Signs.SineGridDefs [numerical-certificate] *
+        T.Lattice.LatticeGeometry [numerical-certificate] *
+    T.Energy.Lattice [Fourier-Poisson]
+      T.Energy.Mixtures [Fourier-Poisson] *
+    T.Energy.Schwartz [Fourier-Poisson]
+      T.Basic [structural] *
+      T.Energy.Density [Fourier-Poisson]
+        T.Energy.Cutoff [Fourier-Poisson]
+          T.Energy.Spectral [Fourier-Poisson]
+            T.Energy.Basic [Fourier-Poisson] *
+  T.Energy.Potentials [Fourier-Poisson]
+    T.Energy.Density [Fourier-Poisson] *
+    T.Energy.Mixtures [Fourier-Poisson] *
+
+== Modules par classe ==
+-- Fourier-Poisson (27)
+   OAI.Analysis.Triangular.Construction.SpectralJetBridge  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.SpectralProduct  thm/lem=12 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.Basic  thm/lem=0 def/struct/abbrev=11
+   OAI.Analysis.Triangular.Energy.Cutoff  thm/lem=19 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Energy.Definitions  thm/lem=0 def/struct/abbrev=8
+   OAI.Analysis.Triangular.Energy.Density  thm/lem=18 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Energy.Gaussian  thm/lem=9 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.GaussianPoisson  thm/lem=9 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.Lattice  thm/lem=2 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.LatticePoisson  thm/lem=9 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.Mixtures  thm/lem=77 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Energy.PairPoisson  thm/lem=9 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Energy.Potentials  thm/lem=6 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.Schwartz  thm/lem=3 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Energy.Spectral  thm/lem=14 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Energy.Theta  thm/lem=11 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Energy.Universal  thm/lem=1 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Schwartz.FourierCLM  thm/lem=10 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Schwartz.FourierPair  thm/lem=17 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Schwartz.Gaussian  thm/lem=5 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Schwartz.GaussianPair  thm/lem=7 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Schwartz.InputCLM  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Schwartz.Realness  thm/lem=15 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Schwartz.Regularity  thm/lem=13 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Schwartz.SpectralCLM  thm/lem=28 def/struct/abbrev=16
+   OAI.Analysis.Triangular.Schwartz.SpectralEnvelope  thm/lem=5 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Schwartz.TailSpectral  thm/lem=8 def/struct/abbrev=2
+-- numerical-certificate (163)
+   OAI.Analysis.Triangular.Certificate.Inverse  thm/lem=100 def/struct/abbrev=54
+   OAI.Analysis.Triangular.Certificate.JetMatrix  thm/lem=45 def/struct/abbrev=25
+   OAI.Analysis.Triangular.Certificate.MatrixInterval  thm/lem=7 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Certificate.Param  thm/lem=0 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Certificate.ParamA  thm/lem=52 def/struct/abbrev=50
+   OAI.Analysis.Triangular.Certificate.ParamActual  thm/lem=11 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Certificate.ParamInterval  thm/lem=31 def/struct/abbrev=21
+   OAI.Analysis.Triangular.Certificate.ParamNorm  thm/lem=4 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Certificate.ParamNormBase  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Certificate.ParamRHS  thm/lem=44 def/struct/abbrev=42
+   OAI.Analysis.Triangular.Certificate.ParamU  thm/lem=46 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Certificate.Polytope  thm/lem=3 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Certificate.PolytopeInterval  thm/lem=8 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Certificate.TargetInterval  thm/lem=96 def/struct/abbrev=51
+   OAI.Analysis.Triangular.Certificate.WaveExpData  thm/lem=54 def/struct/abbrev=29
+   OAI.Analysis.Triangular.Certificate.WaveIntervals  thm/lem=456 def/struct/abbrev=212
+   OAI.Analysis.Triangular.Certificate.WaveJetsData  thm/lem=82 def/struct/abbrev=42
+   OAI.Analysis.Triangular.Construction.ActualCorrection  thm/lem=7 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Construction.ActualInterpolation  thm/lem=9 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Construction.CurvatureSums  thm/lem=40 def/struct/abbrev=20
+   OAI.Analysis.Triangular.Construction.FiniteProjection  thm/lem=5 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Construction.Repetition  thm/lem=12 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Construction.RepetitionBound  thm/lem=5 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Construction.TailEnumeration  thm/lem=10 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Envelope.Analytic  thm/lem=10 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Envelope.Basic  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Envelope.EnvelopeBoxes  thm/lem=13 def/struct/abbrev=8
+   OAI.Analysis.Triangular.Envelope.EnvelopeNorm0  thm/lem=16 def/struct/abbrev=8
+   OAI.Analysis.Triangular.Envelope.EnvelopeNorm1  thm/lem=16 def/struct/abbrev=8
+   OAI.Analysis.Triangular.Envelope.EnvelopeNorm2  thm/lem=14 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Envelope.EnvelopeNorms  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Envelope.EnvelopePsiB  thm/lem=50 def/struct/abbrev=20
+   OAI.Analysis.Triangular.Envelope.EnvelopePsiC  thm/lem=75 def/struct/abbrev=30
+   OAI.Analysis.Triangular.Envelope.EnvelopePsiD  thm/lem=75 def/struct/abbrev=30
+   OAI.Analysis.Triangular.Envelope.EnvelopeSums  thm/lem=31 def/struct/abbrev=13
+   OAI.Analysis.Triangular.Envelope.EnvelopeSumsBase  thm/lem=1 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Envelope.EnvelopeWaves  thm/lem=20 def/struct/abbrev=10
+   OAI.Analysis.Triangular.Envelope.JetEnvelopeAnalytic  thm/lem=7 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Envelope.KernelBounds  thm/lem=11 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Envelope.TailEnvelopeSeries  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Envelope.TargetEnvelope  thm/lem=9 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Lattice.LatticeGeometry  thm/lem=11 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.DeletedAccuracy  thm/lem=8 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Signs.DeletedExponential  thm/lem=4 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Signs.DeletedJets  thm/lem=9 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Signs.DeletedQuotient  thm/lem=5 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Signs.Exceptional  thm/lem=5 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Signs.ExceptionalComparison  thm/lem=4 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.ExceptionalInterval  thm/lem=10 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.ExceptionalSign0  thm/lem=50 def/struct/abbrev=48
+   OAI.Analysis.Triangular.Signs.ExceptionalSign1  thm/lem=50 def/struct/abbrev=48
+   OAI.Analysis.Triangular.Signs.ExceptionalSign2  thm/lem=50 def/struct/abbrev=48
+   OAI.Analysis.Triangular.Signs.ExceptionalSign3  thm/lem=50 def/struct/abbrev=48
+   OAI.Analysis.Triangular.Signs.FarSigns  thm/lem=7 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Signs.GaussianDeleted  thm/lem=13 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Signs.NearSigns  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.OrdinaryComparison  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.RemainderBoxes  thm/lem=4 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Signs.RemainderData0  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData1  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData2  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData3  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData4  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData5  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderData6  thm/lem=12 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderNorm  thm/lem=9 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Signs.RemainderPre  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.RemainderSums0  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums1  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums2  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums3  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums4  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums5  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.RemainderSums6  thm/lem=9 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Signs.SignBase  thm/lem=3 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Signs.Signs00  thm/lem=24 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Signs.Signs01  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs02  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs03  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs04  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs05  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs06  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs10  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs11  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs12  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs13  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs14  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs15  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.Signs16  thm/lem=48 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Signs.SineBarrierBase  thm/lem=5 def/struct/abbrev=5
+   OAI.Analysis.Triangular.Signs.SineGlobal  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.SineGrid0  thm/lem=20 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.SineGrid1  thm/lem=20 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.SineGrid2  thm/lem=20 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.SineGridAnalytic  thm/lem=7 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Signs.SineGridChecks  thm/lem=2 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Signs.SineGridCover  thm/lem=5 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Signs.SineGridDefs  thm/lem=1 def/struct/abbrev=12
+   OAI.Analysis.Triangular.Taylor.CoefficientSpectral  thm/lem=14 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Taylor.CurvatureData00  thm/lem=16 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Taylor.CurvatureData01  thm/lem=16 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Taylor.CurvatureData10  thm/lem=16 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Taylor.CurvatureData11  thm/lem=16 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Taylor.FiniteTaylorError  thm/lem=4 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Taylor.FiniteTaylorIdentity  thm/lem=6 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Taylor.Taylor  thm/lem=0 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorExp  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Taylor.TaylorExp00  thm/lem=14 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorExp01  thm/lem=14 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorExp10  thm/lem=14 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorExp11  thm/lem=14 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorPhase  thm/lem=10 def/struct/abbrev=7
+   OAI.Analysis.Triangular.Taylor.TaylorRows00  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows01  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows02  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows03  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows04  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows05  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows06  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows10  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows11  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows12  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows13  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows14  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows15  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRows16  thm/lem=44 def/struct/abbrev=44
+   OAI.Analysis.Triangular.Taylor.TaylorRowsBase  thm/lem=4 def/struct/abbrev=6
+   OAI.Analysis.Triangular.Taylor.TaylorSpectrum  thm/lem=131 def/struct/abbrev=131
+   OAI.Analysis.Triangular.Taylor.TaylorWave  thm/lem=2 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Taylor.TaylorWave00  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Taylor.TaylorWave000  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave001  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave002  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave003  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave004  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave005  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave006  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave01  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Taylor.TaylorWave010  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave011  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave012  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave013  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave014  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave015  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave016  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave10  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Taylor.TaylorWave100  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave101  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave102  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave103  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave104  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave105  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave106  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave11  thm/lem=1 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Taylor.TaylorWave110  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave111  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave112  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave113  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave114  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave115  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.TaylorWave116  thm/lem=22 def/struct/abbrev=22
+   OAI.Analysis.Triangular.Taylor.VariationBound  thm/lem=5 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Taylor.WaveFunction  thm/lem=11 def/struct/abbrev=6
+-- structural (37)
+   OAI.Analysis.Triangular.Auxiliary.Bernstein  thm/lem=7 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Auxiliary.ExponentialTail  thm/lem=4 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Auxiliary.IntegralBounds  thm/lem=7 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Auxiliary.MatrixNorm  thm/lem=21 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Auxiliary.PolynomialShift  thm/lem=1 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Basic  thm/lem=0 def/struct/abbrev=68
+   OAI.Analysis.Triangular.Construction.ActualInput  thm/lem=7 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Construction.ActualTail  thm/lem=4 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.AtomicCurvature  thm/lem=2 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.BlockOperators  thm/lem=16 def/struct/abbrev=12
+   OAI.Analysis.Triangular.Construction.CoefficientAddition  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.ConcreteSchur  thm/lem=13 def/struct/abbrev=12
+   OAI.Analysis.Triangular.Construction.CurvatureAnalytic  thm/lem=10 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.CurvatureBoxes  thm/lem=3 def/struct/abbrev=9
+   OAI.Analysis.Triangular.Construction.CurvatureEnvelope  thm/lem=10 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Construction.DirectCoordinates  thm/lem=8 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Construction.DirectWaveJets  thm/lem=11 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FarCurvature  thm/lem=11 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Construction.FiniteAssembly  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FiniteCoordinates  thm/lem=6 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FiniteInterpolation  thm/lem=7 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FiniteJets  thm/lem=16 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Construction.FinitePairBridge  thm/lem=4 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FiniteRemainder  thm/lem=10 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Construction.FiniteSystem  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.FiniteTargetBridge  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.L1Kernel  thm/lem=8 def/struct/abbrev=3
+   OAI.Analysis.Triangular.Construction.L1Matrix  thm/lem=8 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Construction.NodeJets  thm/lem=10 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.Normalization  thm/lem=15 def/struct/abbrev=1
+   OAI.Analysis.Triangular.Construction.NormalizedJets  thm/lem=7 def/struct/abbrev=2
+   OAI.Analysis.Triangular.Construction.PeriodicJets  thm/lem=7 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.RepetitionOperators  thm/lem=6 def/struct/abbrev=9
+   OAI.Analysis.Triangular.Construction.Schur  thm/lem=3 def/struct/abbrev=4
+   OAI.Analysis.Triangular.Construction.TailCoordinates  thm/lem=8 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.TailInterpolation  thm/lem=3 def/struct/abbrev=0
+   OAI.Analysis.Triangular.Construction.TailJetVector  thm/lem=6 def/struct/abbrev=4
+
+== Modules de OAI/Analysis/Triangular hors du cone: 49 / 276 ==
+   OAI.Analysis.Triangular.Certificate.AtomicCandidate
+   OAI.Analysis.Triangular.Certificate.AtomicFiniteCertificate
+   OAI.Analysis.Triangular.Certificate.AtomicMatrix
+   OAI.Analysis.Triangular.Certificate.AtomicResidual
+   OAI.Analysis.Triangular.Certificate.AtomicResidualMinus
+   OAI.Analysis.Triangular.Certificate.AtomicResidualPlus
+   OAI.Analysis.Triangular.Certificate.InverseEnclosure
+   OAI.Analysis.Triangular.Certificate.ResidualMinus00
+   OAI.Analysis.Triangular.Certificate.ResidualMinus01
+   OAI.Analysis.Triangular.Certificate.ResidualMinus02
+   OAI.Analysis.Triangular.Certificate.ResidualMinus03
+   OAI.Analysis.Triangular.Certificate.ResidualMinus04
+   OAI.Analysis.Triangular.Certificate.ResidualMinus05
+   OAI.Analysis.Triangular.Certificate.ResidualMinus06
+   OAI.Analysis.Triangular.Certificate.ResidualMinus07
+   OAI.Analysis.Triangular.Certificate.ResidualMinus08
+   OAI.Analysis.Triangular.Certificate.ResidualMinus09
+   OAI.Analysis.Triangular.Certificate.ResidualMinus10
+   OAI.Analysis.Triangular.Certificate.ResidualMinus11
+   OAI.Analysis.Triangular.Certificate.ResidualMinus12
+   OAI.Analysis.Triangular.Certificate.ResidualMinus13
+   OAI.Analysis.Triangular.Certificate.ResidualMinus14
+   OAI.Analysis.Triangular.Certificate.ResidualMinus15
+   OAI.Analysis.Triangular.Certificate.ResidualMinus16
+   OAI.Analysis.Triangular.Certificate.ResidualMinus17
+   OAI.Analysis.Triangular.Certificate.ResidualMinus18
+   OAI.Analysis.Triangular.Certificate.ResidualMinus19
+   OAI.Analysis.Triangular.Certificate.ResidualPlus00
+   OAI.Analysis.Triangular.Certificate.ResidualPlus01
+   OAI.Analysis.Triangular.Certificate.ResidualPlus02
+   OAI.Analysis.Triangular.Certificate.ResidualPlus03
+   OAI.Analysis.Triangular.Certificate.ResidualPlus04
+   OAI.Analysis.Triangular.Certificate.ResidualPlus05
+   OAI.Analysis.Triangular.Certificate.ResidualPlus06
+   OAI.Analysis.Triangular.Certificate.ResidualPlus07
+   OAI.Analysis.Triangular.Certificate.ResidualPlus08
+   OAI.Analysis.Triangular.Certificate.ResidualPlus09
+   OAI.Analysis.Triangular.Certificate.ResidualPlus10
+   OAI.Analysis.Triangular.Certificate.ResidualPlus11
+   OAI.Analysis.Triangular.Certificate.ResidualPlus12
+   OAI.Analysis.Triangular.Certificate.ResidualPlus13
+   OAI.Analysis.Triangular.Certificate.ResidualPlus14
+   OAI.Analysis.Triangular.Certificate.ResidualPlus15
+   OAI.Analysis.Triangular.Certificate.ResidualPlus16
+   OAI.Analysis.Triangular.Certificate.ResidualPlus17
+   OAI.Analysis.Triangular.Certificate.ResidualPlus18
+   OAI.Analysis.Triangular.Certificate.ResidualPlus19
+   OAI.Analysis.Triangular.GaussianMinorants
+   OAI.Analysis.Triangular.Main

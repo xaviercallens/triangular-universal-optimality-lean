@@ -1,0 +1,6 @@
+'TriangularPeriodic.minSep_ge_of_single_gaussian_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.periodic_unique_single_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.periodic_unique_single_gaussian_upEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.ctl_hyps_consistent_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.ctl_minSep_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularPeriodic.ctl_gauss_not_firstShellStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
