@@ -1,0 +1,7 @@
+{
+  "file": "lean/Triangular/YukawaCM.lean",
+  "module": "Triangular.YukawaCM",
+  "rc": 0,
+  "seconds": 30.4,
+  "output": "'TriangularYukawa.yukawa_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.Triangular.YukawaCM.0.TriangularYukawa.iteratedDeriv_yukawa' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'_private.Triangular.YukawaCM.0.TriangularYukawa.yukawa_mul_not_admissible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}
