@@ -7,6 +7,9 @@ Proves that `OAI.TriangularUniversal.AdmissiblePotential` is closed under non-ne
 multiplication and pointwise addition on `(0, ∞)`. Consequently, any non-negative superposition
 `t ↦ c₁ * riesz s₁ t + c₂ * riesz s₂ t` (`s₁, s₂ > 0`, `c₁, c₂ ≥ 0`) — including repulsive
 bi-power cores such as `c₁ r⁻¹² + c₂ r⁻⁶` — is minimized at density one by the triangular lattice.
+
+Conditional on upstream `universal_energy_minimum` (LIMITATIONS, L1). If a term with a positive
+coefficient has `s ≤ 2`, the lattice energy is infinite and the inequality only reads `∞ ≤ ∞` (L5).
 -/
 
 namespace TriangularRiesz
@@ -53,7 +56,8 @@ theorem bi_riesz_admissible {s₁ s₂ c₁ c₂ : ℝ}
     (admissible_smul (riesz_admissible hs₂) hc₂)
 
 /-- **Bi-power Riesz optimality.** At density one, the triangular lattice minimizes every
-non-negative bi-power Riesz core `c₁ r^{-s₁} + c₂ r^{-s₂}` among locally finite configurations. -/
+non-negative bi-power Riesz core `c₁ r^{-s₁} + c₂ r^{-s₂}` among locally finite configurations.
+Conditional on upstream `universal_energy_minimum`. -/
 theorem triangular_bi_riesz_optimal {s₁ s₂ c₁ c₂ : ℝ}
     (hs₁ : 0 < s₁) (hs₂ : 0 < s₂) (hc₁ : 0 ≤ c₁) (hc₂ : 0 ≤ c₂)
     (C : Set Plane) (hC : LocallyFinite C) (hd : DensityOne C) :
