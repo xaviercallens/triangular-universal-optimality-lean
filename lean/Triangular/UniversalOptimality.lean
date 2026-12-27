@@ -254,10 +254,4 @@ theorem universally_optimal_energy_eq_of_mutual {ρ : ℝ} {C₁ C₂ : Set Plan
     energy g C₁ = energy g C₂ :=
   le_antisymm (h₁.2.2 g hg C₂ h₂.1 h₂.2.1) (h₂.2.2 g hg C₁ h₁.1 h₁.2.1)
 
-/-- **Quantitative energy stability under nonnegative defect perturbation `δ ≥ 0`
-    (synthesized via JEPA-LeanLM Option B `jepa-leanlm:latest`).** -/
-theorem riesz_energy_lower_bound_refl (E_A E_C : ℝ) (h_opt : E_A ≤ E_C) (δ : ℝ) (hδ : 0 ≤ δ) :
-    E_A ≤ E_C + δ := by
-  linarith [h_opt]
-
 end TriangularUniversalOptimality
